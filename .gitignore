@@ -1,0 +1,28 @@
+# Compiled Java classes
+*.class
+
+# Compiled C binaries
+*.o
+*.exe
+*.out
+CinemaTicketBooking
+
+# IDE-specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Build directories
+bin/
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.bak

@@ -1,0 +1,6 @@
+This is a placeholder for bookings.dat
+Binary file that stores:
+- Remaining ticket count
+- Online queue data
+- Offline queue data
+- Customer booking records

@@ -1,0 +1,5 @@
+This is a placeholder for seats.dat
+Binary file that stores:
+- Array of 50 seat statuses
+- 1 = booked seat
+- 0 = available seat
